@@ -26,27 +26,6 @@ const testimonials = [
     location: "Devonport",
     thumbnail: "/images/testimonial-3.jpg",
   },
-  {
-    quote:
-      "From staging to settlement, every detail was handled with precision.",
-    author: "James W.",
-    location: "Parnell",
-    thumbnail: "/images/testimonial-4.jpg",
-  },
-  {
-    quote:
-      "Our home sold for 108% of the listed price. We couldn't be happier.",
-    author: "Linda & Mark",
-    location: "Mt Eden",
-    thumbnail: "/images/testimonial-5.jpg",
-  },
-  {
-    quote:
-      "Elena's market knowledge is unmatched. She found buyers we didn't know existed.",
-    author: "David C.",
-    location: "Ponsonby",
-    thumbnail: "/images/testimonial-6.jpg",
-  },
 ]
 
 export function TestimonialsSection() {
@@ -63,7 +42,7 @@ export function TestimonialsSection() {
           </p>
         </AnimatedSection>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             <AnimatedSection key={testimonial.author} delay={index * 0.1}>
               <TestimonialCard {...testimonial} />

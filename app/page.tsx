@@ -9,6 +9,7 @@ import { TestimonialsSection } from "@/components/sections/testimonials-section"
 import { FaqSection } from "@/components/sections/faq-section"
 import { FinalCtaSection } from "@/components/sections/final-cta-section"
 import { BackToTop } from "@/components/back-to-top"
+import { Footer } from "@/components/footer"
 
 export default function Page() {
   return (
@@ -23,6 +24,7 @@ export default function Page() {
         <FaqSection />
         <FinalCtaSection />
       </main>
+      <Footer />
       <BackToTop />
     </>
   )
