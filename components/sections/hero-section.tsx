@@ -50,7 +50,7 @@ export function HeroSection() {
           transition={{ duration: 0.6, delay: 0.6, ease: [0.21, 0.47, 0.32, 0.98] }}
           className="mt-8 sm:mt-10"
         >
-          <CtaButton className="px-5 py-4 text-sm sm:px-8 sm:py-6 sm:text-base md:text-lg">
+          <CtaButton className="px-4 py-3 text-xs sm:px-8 sm:py-6 sm:text-base md:text-lg">
             Claim Your Guaranteed Valuation
           </CtaButton>
         </motion.div>

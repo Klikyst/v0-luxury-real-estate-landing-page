@@ -10,8 +10,8 @@ const stats = [
 
 export function StatisticsSection() {
   return (
-    <section className="bg-primary py-16 md:py-20">
-      <div className="mx-auto max-w-7xl px-4 lg:px-8">
+    <section className="bg-primary py-12 sm:py-16 md:py-20">
+      <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <div className="flex flex-col items-center justify-around gap-10 md:flex-row md:gap-4">
           {stats.map((stat, index) => (
             <AnimatedSection key={stat.label} delay={index * 0.15}>

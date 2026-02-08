@@ -26,7 +26,7 @@ export function CtaButton({
         onClick={() => setOpen(true)}
         size={size}
         className={cn(
-          "bg-accent text-accent-foreground font-sans font-semibold tracking-wide uppercase hover:bg-gold-hover transition-colors",
+          "bg-accent text-accent-foreground font-sans font-semibold tracking-wide uppercase hover:bg-gold-hover transition-colors max-w-full whitespace-normal text-center leading-snug",
           className
         )}
       >

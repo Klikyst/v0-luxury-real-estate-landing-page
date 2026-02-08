@@ -47,7 +47,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-border bg-forest text-primary-foreground">
-      <div className="mx-auto max-w-7xl px-4 py-12 lg:px-8 md:py-16">
+      <div className="mx-auto max-w-7xl px-6 py-10 sm:px-8 sm:py-12 md:py-16">
         <AnimatedSection>
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {/* Brand */}

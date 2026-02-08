@@ -57,8 +57,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en-NZ" className={`${geistSans.variable} ${playfair.variable}`}>
-      <body className="font-sans antialiased">{children}</body>
+    <html lang="en-NZ" className={`${geistSans.variable} ${playfair.variable}`} suppressHydrationWarning>
+      <body className="font-sans antialiased overflow-x-hidden">{children}</body>
     </html>
   )
 }

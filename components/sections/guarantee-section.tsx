@@ -5,15 +5,15 @@ import { AnimatedSection } from "@/components/animated-section"
 
 export function GuaranteeSection() {
   return (
-    <section id="guarantee" className="py-20 md:py-28 bg-muted/50">
-      <div className="mx-auto max-w-3xl px-4 lg:px-8">
+    <section id="guarantee" className="py-14 sm:py-20 md:py-28 bg-muted/50">
+      <div className="mx-auto max-w-3xl px-6 sm:px-8">
         <AnimatedSection>
-          <div className="rounded-xl border border-accent/30 bg-background p-8 text-center shadow-sm md:p-12">
-            <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-accent/10">
-              <ShieldCheck className="h-8 w-8 text-accent" strokeWidth={1.5} />
+          <div className="rounded-xl border border-accent/30 bg-background p-6 text-center shadow-sm sm:p-8 md:p-12">
+            <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10 sm:mb-6 sm:h-16 sm:w-16">
+              <ShieldCheck className="h-7 w-7 text-accent sm:h-8 sm:w-8" strokeWidth={1.5} />
             </div>
 
-            <h2 className="font-serif text-3xl font-semibold text-foreground md:text-4xl text-balance">
+            <h2 className="font-serif text-2xl font-semibold text-foreground sm:text-3xl md:text-4xl text-balance">
               The Elena Vance Guarantee
             </h2>
 

@@ -29,10 +29,10 @@ const properties = [
 
 export function PropertiesSection() {
   return (
-    <section id="properties" className="py-20 md:py-28">
-      <div className="mx-auto max-w-7xl px-4 lg:px-8">
+    <section id="properties" className="py-14 sm:py-20 md:py-28">
+      <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <AnimatedSection>
-          <h2 className="text-center font-serif text-3xl font-semibold text-foreground md:text-4xl text-balance">
+          <h2 className="text-center font-serif text-2xl font-semibold text-foreground sm:text-3xl md:text-4xl text-balance">
             Exclusive Suburban Estates
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center font-sans text-base leading-relaxed text-muted-foreground md:text-lg">
