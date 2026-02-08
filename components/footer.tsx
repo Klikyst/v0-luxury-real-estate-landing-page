@@ -106,8 +106,11 @@ export function Footer() {
         <AnimatedSection delay={0.2}>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
             {/* Copyright */}
-            <p className="font-sans text-xs text-primary-foreground/70 sm:text-sm">
-              © {currentYear} Elena Vance Real Estate. All rights reserved.
+            <p
+              suppressHydrationWarning
+              className="font-sans text-xs text-primary-foreground/70 sm:text-sm"
+            >
+              &copy; {currentYear} Elena Vance Real Estate. All rights reserved.
             </p>
 
             {/* Legal links */}

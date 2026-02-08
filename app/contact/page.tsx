@@ -133,6 +133,7 @@ export default function ContactPage() {
                       type="text"
                       placeholder="Sarah"
                       className="text-sm"
+                      suppressHydrationWarning
                     />
                   </div>
                   <div className="flex flex-col gap-2">
@@ -144,6 +145,7 @@ export default function ContactPage() {
                       type="text"
                       placeholder="Mitchell"
                       className="text-sm"
+                      suppressHydrationWarning
                     />
                   </div>
                 </div>
@@ -156,6 +158,7 @@ export default function ContactPage() {
                     type="email"
                     placeholder="sarah@example.com"
                     className="text-sm"
+                    suppressHydrationWarning
                   />
                 </div>
                 <div className="flex flex-col gap-2">
@@ -167,6 +170,7 @@ export default function ContactPage() {
                     type="tel"
                     placeholder="+64 21 123 4567"
                     className="text-sm"
+                    suppressHydrationWarning
                   />
                 </div>
                 <div className="flex flex-col gap-2">
@@ -178,6 +182,7 @@ export default function ContactPage() {
                     rows={4}
                     placeholder="Tell me about your property or what you're looking for..."
                     className="flex w-full rounded-md border border-input bg-background px-3 py-2 font-sans text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                    suppressHydrationWarning
                   />
                 </div>
                 <Button

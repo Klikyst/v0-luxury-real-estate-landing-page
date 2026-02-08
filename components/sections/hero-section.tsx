@@ -25,12 +25,12 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-black/45" />
 
       {/* Content */}
-      <div className="relative z-10 mx-auto max-w-4xl px-4 text-center">
+      <div className="relative z-10 mx-auto max-w-4xl px-6 text-center sm:px-8">
         <motion.h1
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2, ease: [0.21, 0.47, 0.32, 0.98] }}
-          className="font-serif text-4xl font-bold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl text-balance"
+          className="font-serif text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-7xl text-balance"
         >
           Your Estate Sold in 30 Days. Guaranteed.
         </motion.h1>
@@ -39,7 +39,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4, ease: [0.21, 0.47, 0.32, 0.98] }}
-          className="mx-auto mt-6 max-w-2xl font-sans text-lg leading-relaxed text-white/90 md:text-xl text-pretty"
+          className="mx-auto mt-4 max-w-2xl font-sans text-base leading-relaxed text-white/90 sm:mt-6 sm:text-lg md:text-xl text-pretty"
         >
           {"Auckland's most trusted closer. If I don't sell your property for the agreed premium, you pay $0 commission."}
         </motion.p>
@@ -48,9 +48,9 @@ export function HeroSection() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.6, ease: [0.21, 0.47, 0.32, 0.98] }}
-          className="mt-10"
+          className="mt-8 sm:mt-10"
         >
-          <CtaButton className="px-8 py-6 text-base md:text-lg">
+          <CtaButton className="px-5 py-4 text-sm sm:px-8 sm:py-6 sm:text-base md:text-lg">
             Claim Your Guaranteed Valuation
           </CtaButton>
         </motion.div>

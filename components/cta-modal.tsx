@@ -34,35 +34,39 @@ export function CtaModal({ open, onOpenChange }: CtaModalProps) {
           className="flex flex-col gap-4 pt-2"
         >
           <div className="flex flex-col gap-2">
-            <Label htmlFor="fullName">Full Name</Label>
+            <Label htmlFor="cta-fullName">Full Name</Label>
             <Input
-              id="fullName"
+              id="cta-fullName"
               type="text"
               placeholder="e.g. Sarah Mitchell"
+              suppressHydrationWarning
             />
           </div>
           <div className="flex flex-col gap-2">
-            <Label htmlFor="email">Email Address</Label>
+            <Label htmlFor="cta-email">Email Address</Label>
             <Input
-              id="email"
+              id="cta-email"
               type="email"
               placeholder="sarah@example.com"
+              suppressHydrationWarning
             />
           </div>
           <div className="flex flex-col gap-2">
-            <Label htmlFor="phone">Phone Number</Label>
+            <Label htmlFor="cta-phone">Phone Number</Label>
             <Input
-              id="phone"
+              id="cta-phone"
               type="tel"
               placeholder="+64 21 123 4567"
+              suppressHydrationWarning
             />
           </div>
           <div className="flex flex-col gap-2">
-            <Label htmlFor="address">Property Address</Label>
+            <Label htmlFor="cta-address">Property Address</Label>
             <Input
-              id="address"
+              id="cta-address"
               type="text"
               placeholder="123 Estate Lane, Remuera"
+              suppressHydrationWarning
             />
           </div>
           <Button
