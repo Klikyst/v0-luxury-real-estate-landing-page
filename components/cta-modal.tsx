@@ -1,5 +1,6 @@
 "use client"
 
+// Custom modal implementation - does not use @radix-ui/react-dialog
 import { useEffect, useRef } from "react"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
