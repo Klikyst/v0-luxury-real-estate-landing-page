@@ -2,6 +2,7 @@ import React from "react"
 import type { Metadata, Viewport } from "next"
 import { Geist } from "next/font/google"
 import { Playfair_Display } from "next/font/google"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 import "./globals.css"
 
@@ -58,7 +59,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-NZ" className={`${geistSans.variable} ${playfair.variable}`} suppressHydrationWarning>
-      <body className="font-sans antialiased overflow-x-hidden">{children}</body>
+      <body className="font-sans antialiased overflow-x-hidden">
+        {children}
+        <SpeedInsights />
+      </body>
     </html>
   )
 }
