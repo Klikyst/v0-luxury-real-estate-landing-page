@@ -1,9 +1,6 @@
 "use client"
 
-import React from "react"
-
-import { useRef } from "react"
-import { motion, useInView } from "framer-motion"
+import { useRef, useEffect, useState } from "react"
 import { cn } from "@/lib/utils"
 
 interface AnimatedSectionProps {
@@ -14,11 +11,11 @@ interface AnimatedSectionProps {
   once?: boolean
 }
 
-const directionOffset = {
-  up: { y: 40, x: 0 },
-  left: { x: -40, y: 0 },
-  right: { x: 40, y: 0 },
-  none: { x: 0, y: 0 },
+const directionClass: Record<string, string> = {
+  up: "animate-reveal",
+  left: "animate-reveal-left",
+  right: "animate-reveal-right",
+  none: "animate-reveal",
 }
 
 export function AnimatedSection({
@@ -29,23 +26,35 @@ export function AnimatedSection({
   once = true,
 }: AnimatedSectionProps) {
   const ref = useRef<HTMLDivElement>(null)
-  const isInView = useInView(ref, { once, margin: "-80px" })
+  const [inView, setInView] = useState(false)
 
-  const offset = directionOffset[direction]
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true)
+          if (once) observer.unobserve(el)
+        } else if (!once) {
+          setInView(false)
+        }
+      },
+      { rootMargin: "-80px" }
+    )
+
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [once])
 
   return (
-    <motion.div
+    <div
       ref={ref}
-      initial={{ opacity: 0, ...offset }}
-      animate={isInView ? { opacity: 1, x: 0, y: 0 } : { opacity: 0, ...offset }}
-      transition={{
-        duration: 0.7,
-        delay,
-        ease: [0.21, 0.47, 0.32, 0.98],
-      }}
-      className={cn(className)}
+      className={cn(directionClass[direction], inView && "in-view", className)}
+      style={{ transitionDelay: `${delay}s` }}
     >
       {children}
-    </motion.div>
+    </div>
   )
 }
